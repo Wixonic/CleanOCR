@@ -1,0 +1,9 @@
+node_modules/
+storage/
+
+secrets.js*
+secrets.ts
+
+*.log
+.DS_Store
+package-lock.json
